@@ -1,0 +1,5 @@
+Link to register 
+https://docs.xilinx.com/r/en-US/pg115-mdm/Debug-Register-Access-Control-Register-DBG_CT
+
+UART BRG  
+https://www.maxlinear.com/Files/Documents/Intro-to-UARTs.pdf
