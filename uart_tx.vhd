@@ -1,29 +1,3 @@
--------------------------------------------------------------------------------
--- Copyright (c) Elsys Group
---
--- Use of this source code through a simulator and/or a compiler tool
--- is illegal if not authorized through Elsys Group License agreement.
--------------------------------------------------------------------------------
--- File : uart_tx.vhd
--- Author : Stephen Neopane 
--- Email : 
--- Organization: Elsys Cachan
--- Created : 03 May 2023
--- Last update : 03 May 2023
--- Simulators : ModelSim SE 10.5c
--- Synthesizers: QModelSim SE 10.5c
--- Targets :
--- Dependency : None
--------------------------------------------------------------------------------
--- Description : Description of my package
--------------------------------------------------------------------------------
--- Version : 1
--- Date : 2023 3rd May 
--- Modifier : Stephen Neopane	
--- Modif. : 
--- Second Line of my modifications : 
--------------------------------------------------------------------------------
-
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 use IEEE.NUMERIC_STD.ALL;
